@@ -4,7 +4,7 @@ Software Engineer based in São Paulo, Brazil, with 7+ years of experience build
 
 I'm particularly interested in software architecture, distributed systems, cloud computing, and building reliable, maintainable software.
 
-Currently pursuing an MBA in Software Engineering at USP/ESALQ.
+Currently pursuing an MBA in Software Engineering at USP.
 
 ### 💻 Technical expertise
 
@@ -17,7 +17,7 @@ Currently pursuing an MBA in Software Engineering at USP/ESALQ.
 
 ### 🎓 Education & Certifications
 
-- MBA in Software Engineering — USP/ESALQ (In progress)
+- MBA in Software Engineering — USP (In progress)
 - Degree in Systems Analysis and Development — IFSP
 - Microsoft Certified: Azure Fundamentals (AZ-900)
 
